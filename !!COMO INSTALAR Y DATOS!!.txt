@@ -1,0 +1,46 @@
+Esta optimizacion fue hecha y creada para una version de 2023 de Subnautica. 
+Asi que si utilizas una version superior a esa, es posible que la optimizacion no funciona correctamente!
+Pero, es cuestion de probar!
+
+ANTES DE INSTALAR LA OPTIMIZACION. RECORDA HACERLE UNA COPIA DE SEGURIDAD A LOS ARCHIVOS! YA QUE PUEDEN HABER FALLOS
+Y NO FUNCIONAR CORRECTAMENTE!!
+
+Para instalarla tienes que buscar la carpeta raiz de tu juego. La carpeta raiz es donde se encuentran todos los datos del juego
+como por ejemplo el ejecutable del mismo. Las subcarpetas con los archivos, etc etc
+
+-¿Como se encuentra la carpeta raiz?
+
+Si tienes el juego en steam, para encontrar esta carpeta es mas sencillo, solo tienes que hacer lo siguiente
+- Vas a la biblioteca de Steam
+- Buscas el nombre del juego
+- Le vas a dar click derecho 'Propiedades'
+- Ahora vas a ir al apartado de 'Archivos instalados'
+- Alli. Vas a tocar el boton de 'Browse' en el apartado de 'Tamaño de la instalacion'
+- Y listo! Ya estas en la carpeta raiz del juego
+
+Si tenes un juego pirateado que instalaste gracias a un instalador y tenes un acceso directo. Es tambien sencillo
+- Vas a ir al escritorio y vas a buscar el acceso directo del juego
+- Le vas a dar click derecho al icono y vas a tocar "Abrir ubicacion del archivo".
+- Y listo! Ya estas en la carpeta raiz del juego
+
+-¿Como se instala?
+
+Para instalarlo. Tienes que ir a la carpeta donde se encuentra este archivo que estas leyendo
+y buscar la carpeta 'Archivos de Optimizacion'
+En esta carpeta. Se encuentran todas las optimizaciones del juego, simplemente tienes que seleccionar todos los archivos de la carpeta y copiarlos
+Ahora, vas a ir a la carpeta raiz del juego y los vas a pegar. Si te da la opcion de remplazar dale que si!
+Listo! Inicia el juego y prueba!
+
+-¿No te funciona la optimizacion? ¿Tienes un error?
+
+Si por alguna extraña razon la optimizacion no te gusta o no te funciona y el juego crashea. 
+Puedes restaurarla en steam de manera sencilla, para hacerlo tienes que hacer lo siguiente:
+- Vas a la biblioteca de Steam
+- Buscas el nombre del juego
+- Le vas a dar click derecho 'Propiedades'
+- Alli. Vas a tocar el boton de 'Verificar integridad de los archivos'
+- Cuando toques eso. Steam comprobara las modificaciones del juego y restaurara los archivos a los originales
+- Al terminar ese proceso, puedes iniciar el juego y funcionara correctamente!
+
+Si tenes el juego pirata o no de steam. Utiliza la copia de seguridad QUE ANTERIORMENTE TE MENCIONE! Si no la hiciste.
+Bueno, te va a tocar reinstalar el juego!
